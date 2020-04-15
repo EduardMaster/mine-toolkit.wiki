@@ -7,7 +7,7 @@ _Creating fake offline player_
 
 _Getting offline UUID_
 
-`fake.getUUID()`
+`UUID playerId = fake.getUUID()`
 
 
 Doing Scoreboard using this class FakePlayer reduce a lot of Lag because Bukkit.getOfflinePlayer("NickName") have a loop of the All offline players that have entered in the server
