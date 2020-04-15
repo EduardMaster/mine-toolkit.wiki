@@ -3,9 +3,7 @@ Here you will learn how to use the API called with my name. This API is only for
 
 _Creating fake offline player_
 `FakePlayer fake = new FakePlayer("PlayerName");`
-
-_getting offline UUID_
-
+_Getting offline UUID_
 `fake.getUUID()`
 
 
