@@ -24,6 +24,18 @@ If you want to test that class use this on onEnable() method
 `ScoreboardComDisplayboard.ligar(this);`
 
 
+**Using DisplayBoard class from scratch**
 
+Setting a header to a Scoreboard
+
+`displayBoard.setDisplay("&6Skywars");`
+
+Creating an empty line
+
+`displayBoard.empty(15)`
+
+Creating a custom line
+
+`displayBoard.set(15,"&bPlayerName: $playerName")`
 
 
