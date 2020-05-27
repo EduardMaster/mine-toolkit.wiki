@@ -3,6 +3,7 @@
 _This API is only for players who wants to make plugins faster but is not recommended if you want to have a deep learning of Bukkit API_
 
 When you need to make a **Scoreboard**, you don't need to create all the code from scratch, I had created a class **DisplayBoard** that make a Scoreboard faster
+
 _Creating fake offline player_
 
 `FakePlayer fake = new FakePlayer("PlayerName");`
