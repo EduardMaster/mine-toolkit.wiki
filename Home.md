@@ -38,4 +38,7 @@ Creating a custom line
 
 `displayBoard.set(15,"&bPlayerName: $playerName")`
 
+Applying a scoreboard to a Player
+
+`displayBoard.apply(player)`
 
