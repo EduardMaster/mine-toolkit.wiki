@@ -4,7 +4,7 @@ _This API is only for players who wants to make plugins faster but is not recomm
 
 When you need to make a **Scoreboard**, you don't need to create all the code from scratch, I had created a class **DisplayBoard** that make a Scoreboard faster
 
-**FakePlayer **class is used on DisplayBoard class
+**FakePlayer** class is used on DisplayBoard class
 _Creating fake offline player_
 
 `FakePlayer fake = new FakePlayer("PlayerName");`
