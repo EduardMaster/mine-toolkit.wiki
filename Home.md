@@ -1,6 +1,6 @@
 # Welcome to the EduardAPI wiki!
-### Here you will learn how to use the API called with my name.
-_This API is only for players who wants to make plugins faster but is not recommended if you want to have a deep learning of Bukkit API_
+### Here you will learn how to use my API.
+_This API is for my use purpose but, if you intereset in knowing see down below the principals uses of it.
 
 When you need to make a **Scoreboard**, you don't need to create all the code from scratch, I had created a class **DisplayBoard** that make a Scoreboard faster
 
@@ -19,11 +19,6 @@ Making a Scoreboard using this class FakePlayer is better than use `Bukkit.getOf
 
 Look this page to see all [DisplayBoard Tutorial](https://github.com/EduardMaster/Curso-de-Plugins/blob/master/src/main/java/net/eduard/curso/sistemas/ScoreboardComDisplayboard.java)
 
-If you want to test that class use this on onEnable() method
-
-`ScoreboardComDisplayboard.ligar(this);`
-
-
 **Using DisplayBoard class from scratch**
 
 Setting a header to a Scoreboard
@@ -41,4 +36,6 @@ Creating a custom line
 Applying a scoreboard to a Player
 
 `displayBoard.apply(player)`
+
+Coming soon next Tutoriais
 
