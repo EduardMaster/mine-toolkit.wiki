@@ -1,6 +1,6 @@
 # Welcome to the EduardAPI wiki!
 ### Here you will learn how to use my API.
-_This API is for my use purpose but, if you intereset in knowing see down below the principals uses of it.
+This API is for my use purpose but, if you intereset in knowing see down below the principals uses of it.
 
 When you need to make a **Scoreboard**, you don't need to create all the code from scratch, I had created a class **DisplayBoard** that make a Scoreboard faster
 
