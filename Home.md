@@ -16,12 +16,19 @@ _Creating fake offline player_
 Complete tutorial Here (Portuguese): [DisplayBoard Tutorial](https://github.com/EduardMaster/Curso-de-Plugins/blob/master/src/main/java/net/eduard/curso/dependencia/ScoreboardComDisplayboard.java)
 
 Setting a header to a Scoreboard
+
 `displayBoard.setDisplay("&6Skywars");`
+
 Creating an empty line
+
 `displayBoard.empty(15)`
+
 Creating a custom line
+
 `displayBoard.set(15,"&bPlayerName: $playerName")`
+
 Applying a scoreboard to a Player
+
 `displayBoard.apply(player)`
 
 # Coming soon more Tutorials
