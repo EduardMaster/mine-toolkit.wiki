@@ -3,14 +3,14 @@
 
 Class **game.FakePlayer** is a way to create _OfflinePlayer_ but not register in the Server
 
-When you need to make a **Scoreboard** in a server before 1.8, you can only do it using OfflinePlayer, for that reason I created **FakePlayer** that priorizes the **hashCode()** to the PlayerName not UUID like **OfflinePlayer** classe does
-_hashcode() is a method that inform the HashMap what list is to save this HashKey_
+When you need to make a **Scoreboard** in a server before 1.8, you can only do it using OfflinePlayer, for that reason I created **FakePlayer** that priorizes the **hashCode()** to the PlayerName not UUID like **OfflinePlayer** classe does.
+
+OBS:_hashcode() is a method that inform the HashMap what what it the Integer of this Key
 
 _Creating fake offline player_
 `FakePlayer fake = new FakePlayer("PlayerName");`
 
 Complete tutorial Here (Portuguese): [DisplayBoard Tutorial](https://github.com/EduardMaster/Curso-de-Plugins/blob/master/src/main/java/net/eduard/curso/dependencia/ScoreboardComDisplayboard.java)
-
 
 Setting a header to a Scoreboard
 `displayBoard.setDisplay("&6Skywars");`
@@ -20,5 +20,6 @@ Creating a custom line
 `displayBoard.set(15,"&bPlayerName: $playerName")`
 Applying a scoreboard to a Player
 `displayBoard.apply(player)`
-Coming soon more Tutorials
+
+# Coming soon more Tutorials
 
