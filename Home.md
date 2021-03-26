@@ -5,7 +5,10 @@ Class **game.FakePlayer** is a way to create _OfflinePlayer_ but not register in
 
 When you need to make a **Scoreboard** in a server before 1.8, you can only do it using OfflinePlayer, for that reason I created **FakePlayer** that priorizes the **hashCode()** to the PlayerName not UUID like **OfflinePlayer** classe does.
 
-OBS:_hashcode() is a method that inform the HashMap what what it the Integer of this Key
+**FakePlayer** modify the **hashCode()** to the be based on PlayerName not on UUID like **OfflinePlayer** class does.
+OBS:_hashcode() is a method that inform the HashMap what it the Integer of this Key
+
+I use **FakePlayer** to make plugins using _HashMap<FakePlayer Double>_ to save Players Money and others informations (for small plugins), big plugins I create new Object that inside has a variable `FakePlayer player;`
 
 _Creating fake offline player_
 `FakePlayer fake = new FakePlayer("PlayerName");`
