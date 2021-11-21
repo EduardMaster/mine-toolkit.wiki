@@ -1,4 +1,4 @@
-# Sej bem vindo
+# Como funciona o EduardAPI
 ## Como utilizar a API do Edu
 ### Todas Features disponíveis
 - Criação de Scoreboard com **DisplayBoard**
