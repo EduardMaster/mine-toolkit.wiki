@@ -1,10 +1,10 @@
-# Como funciona o EduardAPI
-## Como utilizar a API do Edu
-### Todas Features disponíveis
-- Criação de Scoreboard com **DisplayBoard**
-- Em breve vou listar aqui todos
+# How Works MineToolKit
 
-## Utilizando **DisplayBoard**
+### All Features available
+- Create Scoreboards using **DisplayBoard**
+...
+
+## Using **DisplayBoard**
 
 `DisplayBoard displayboard = new DisplayBoard("Titulo", "Linha1","Linha2");`
 
