@@ -2,7 +2,7 @@
 
 ### All Features available
 - Create Scoreboards using **DisplayBoard**
-...
+- All features will be listed later
 
 ## Using **DisplayBoard**
 
