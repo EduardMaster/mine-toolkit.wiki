@@ -6,6 +6,8 @@
 
 ## Using **DisplayBoard**
 ```java
+import br.com.eduard.mine_toolkit.game.DisplayBoard;
+
 DisplayBoard displayboard = new DisplayBoard("Titulo", "Linha1","Linha2");
 displayBoard.setDisplay("&6Skywars");
 displayBoard.empty(15)
